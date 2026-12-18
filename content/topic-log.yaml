@@ -2580,6 +2580,12 @@ topics:
     channels:
       video: {url: null, published_at: null}
     notes: "Полный текст для суфлёра; 50–65 секунд; одобрено пилотом 08.08. Дедуп: C-014 «Зачем я строю IWE» (миссия автора) — здесь урок про планку желаний зрителя."
+    tiktok:
+      audience: "Студент"
+      series: "Взросление вместе с ИИ"
+      order: 4
+      adaptation: "Почему ваши мечты остались прежними?"
+      angle: "Условная ситуация. Какой старый замысел вы отвергли из-за отсутствия команды?"
 
   - id: "C-115"
     proposed: 2026-08-08
@@ -2608,6 +2614,12 @@ topics:
     channels:
       video: {url: null, published_at: null}
     notes: "Полный текст для суфлёра; 50–65 секунд; одобрено пилотом 08.08. Дедуп: C-107 (организация), C-112 (владение памятью), снятый ролик «экзоскелет или автопилот» (замена мышления) — здесь урок: кому достаётся накопленный опыт."
+    tiktok:
+      audience: "Студент"
+      series: "Взросление вместе с ИИ"
+      order: 3
+      adaptation: "А ваш ИИ перейдёт с вами на второй курс?"
+      angle: "После первого года какую ошибку из первого семестра теперь обнаружит проверка, которую вы сохранили?"
 
   - id: "C-117"
     proposed: 2026-08-08
@@ -3306,3 +3318,220 @@ topics:
     published: null
     draft_path: null
     notes: "Исходная заметка: «А чувства эмоции это состояние системы и когда система находится в таком состоянии что воздействие идёт вовнутрь это и есть чувства». Дедуп 14.12: близких тем в реестре и черновиках нет. Область и ипостась поставлены агентом, пилот может поправить."
+
+  # РП442. Направление «Студент». Ещё два сюжета используют варианты C-116 и C-114.
+  - id: "C-161"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Кто придумал самую сложную задачу на олимпиаде?"
+    why_now: "РП442. В таблице результатов нет автора условия. Кто заметил, о чём стоит спросить?"
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-18-kto-pridumal-samuyu-slozhnuyu-zadachu-na-olimpiade.md"
+    tiktok:
+      audience: "Студент"
+      series: "Ловушки отличника"
+      order: 1
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Старый сюжет об олимпиаде сравнивает доступный ИИ контекст. Здесь меняется роль самого участника."
+
+  - id: "C-162"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O6
+    hypostasis: I4
+    type: T3
+    hook: "А кто выбрал соревнование, в котором вы так стараетесь победить?"
+    why_now: "РП442. Сравните, чего стоит год подготовки, с тем, на что можно потратить этот год вне соревнования."
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-18-kto-vybral-sorevnovanie.md"
+    tiktok:
+      audience: "Студент"
+      series: "Ловушки отличника"
+      order: 2
+    channels:
+      video: {url: null, published_at: null}
+    notes: "C-121 разбирает, какие возможности закрывает выбор. Здесь вопрос о том, чьи критерии успеха мы приняли."
+
+  - id: "C-163"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Вы поступили в лучший университет. А зачем?"
+    why_now: "РП442. Если вручить диплом сегодня, ради чего вы придёте завтра? Спланируйте первый семестр вокруг ответа."
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-18-vy-postupili-v-luchshiy-universitet-a-zachem.md"
+    tiktok:
+      audience: "Студент"
+      series: "Ловушки отличника"
+      order: 3
+    channels:
+      video: {url: null, published_at: null}
+    notes: "C-138 про старт работы до диплома. Здесь проверка мотивов выбора места учёбы."
+
+  - id: "C-164"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Что вы будете создавать, когда перестанут ставить оценки?"
+    why_now: "РП442. После последнего зачёта у проекта остаётся или исчезает следующий шаг. По чьей инициативе он произойдёт?"
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-18-chto-vy-budete-sozdavat-kogda-perestanut-stavit-otsenki.md"
+    tiktok:
+      audience: "Студент"
+      series: "Ловушки отличника"
+      order: 4
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Финал о личном выборе продолжать дело без внешней оценки."
+
+  - id: "C-165"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Какую самую сложную задачу вы решили без чужого поручения?"
+    why_now: "РП442. Вспомните последнее собственное решение и его адресата. Чем трудность задачи отличается от самостоятельности выбора?"
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Первые шаги инженера"
+      order: 1
+    channels:
+      video: {url: null, published_at: null}
+    notes: "C-148 о переходе от затруднения к постановке задачи. Здесь проверяем источник инициативы."
+
+  - id: "C-166"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Что бы вы сделали, если бы вам подарили четыре часа с выдающимся инженером?"
+    why_now: "РП442. Принесите на встречу неудачную попытку. Сравните вопросы до и после попытки."
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Первые шаги инженера"
+      order: 2
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Мысленный эксперимент. Ценность встречи зависит от того, что вы успели попробовать."
+
+  - id: "C-167"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Почему более быстрый робот проиграл?"
+    why_now: "РП442. Рейс занимает 50 или 60 секунд, подготовка между рейсами 30 или 5. Два рейса занимают 130 и 125 секунд. Что мы оптимизируем?"
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Первые шаги инженера"
+      order: 3
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Мысленный эксперимент. Время подготовки после последнего рейса не учитываем."
+
+  - id: "C-168"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Как получить пятёрку за совершенно бесполезную работу?"
+    why_now: "РП442. У приложения отличная оценка. Как узнать, воспользуется ли им кто-нибудь после защиты?"
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Первые шаги инженера"
+      order: 4
+    channels:
+      video: {url: null, published_at: null}
+    notes: "C-157 о наблюдаемом результате. Здесь о разных критериях оценки проекта."
+
+  - id: "C-169"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O6
+    hypostasis: I4
+    type: T3
+    hook: "Выбираете профессию на всю жизнь? А сколько профессий вы собираетесь создать?"
+    why_now: "РП442. Придумайте роль для проекта, для которой пока нет подходящего названия."
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Первые шаги инженера"
+      order: 5
+    channels:
+      video: {url: null, published_at: null}
+    notes: "C-150 о самостоятельном выборе. Здесь о создании новых сочетаний работ."
+
+  - id: "C-170"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "Сколько человек вы возьмёте с собой в университет?"
+    why_now: "РП442. Кого хотелось бы иметь рядом для первого проекта? Распределите роли между собой, людьми и ИИ."
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Взросление вместе с ИИ"
+      order: 1
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Рассмотреть потребность в разных ролях до выбора помощников."
+
+  - id: "C-171"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O4
+    hypostasis: I4
+    type: T3
+    hook: "В каком возрасте вы собираетесь стать руководителем?"
+    why_now: "РП442. Кто ставит задачу ИИ, принимает результат и отвечает за ошибку? Показать одну управленческую работу, доступную уже сейчас."
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Взросление вместе с ИИ"
+      order: 2
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Управленческая роль при работе с ИИ отличается от должности."
+
+  - id: "C-172"
+    proposed: 2026-12-18
+    accepted: 2026-12-18
+    area: O6
+    hypostasis: I4
+    type: T3
+    hook: "Почему я бы не стал составлять план жизни на десять лет?"
+    why_now: "РП442. Какой опыт ближайшего семестра помог бы обнаружить возможность, которой вы сегодня не видите?"
+    status: accepted
+    draft_path: null
+    tiktok:
+      audience: "Студент"
+      series: "Взросление вместе с ИИ"
+      order: 5
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Предложение обсудить пересмотр долгосрочного замысла после опыта."
