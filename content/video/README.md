@@ -26,7 +26,7 @@
 
 | Порядок | Текст для суфлёра | Предмет в кадре | Проба речи | Съёмка | Монтаж | Публикация |
 |---|---|---|---|---|---|---|
-| 1 | [Кто придумал задачу?](2026-12-18-kto-pridumal-samuyu-slozhnuyu-zadachu-na-olimpiade.md) | Карта | 56 с | ждёт дубля | — | — |
+| 1 | [Двойка по самостоятельности](2026-12-18-kto-pridumal-samuyu-slozhnuyu-zadachu-na-olimpiade.md) | Лист с оценками и условием задачи на обороте | 56 с | ждёт дубля | — | — |
 | 2 | [Кто выбрал соревнование?](2026-12-18-kto-vybral-sorevnovanie.md) | Два пальца, затем один | 53 с | ждёт дубля | — | — |
 | 3 | [Диплом на входе](2026-12-18-vy-postupili-v-luchshiy-universitet-a-zachem.md) | Лист вместо диплома | 56 с | ждёт дубля | — | — |
 | 4 | [После пятёрки](2026-12-18-chto-vy-budete-sozdavat-kogda-perestanut-stavit-otsenki.md) | Телефон | 56 с | ждёт дубля | — | — |
@@ -187,7 +187,7 @@
 | — | [ИИ помогает успевать больше. Поэтому вы себя перегружаете](2026-11-16-ii-pomogaet-uspevat-bolshe-perezagruz.md) | О1 | И1 | C-155 |
 | — | [«Стал эффективнее» — это не результат. Покажите пальцем](2026-11-16-pokazhite-palcem-rezultat.md) | О5 | И4 | C-157 |
 | — | [Устали или выгорели? Проверка за одну ночь](2026-11-16-ustal-ili-vygorel-proverka-snom.md) | О1 | И1 | C-158 |
-| 1 | [Кто придумал самую сложную задачу на олимпиаде?](2026-12-18-kto-pridumal-samuyu-slozhnuyu-zadachu-na-olimpiade.md) | О4 | И4 | C-161 |
+| 1 | [Двойка по самостоятельности](2026-12-18-kto-pridumal-samuyu-slozhnuyu-zadachu-na-olimpiade.md) | О4 | И4 | C-161 |
 | 2 | [А кто выбрал соревнование, в котором вы так стараетесь победить?](2026-12-18-kto-vybral-sorevnovanie.md) | О6 | И4 | C-162 |
 | 3 | [Вы поступили в лучший университет. А зачем?](2026-12-18-vy-postupili-v-luchshiy-universitet-a-zachem.md) | О4 | И4 | C-163 |
 | 4 | [Что вы будете создавать, когда перестанут ставить оценки?](2026-12-18-chto-vy-budete-sozdavat-kogda-perestanut-stavit-otsenki.md) | О4 | И4 | C-164 |
