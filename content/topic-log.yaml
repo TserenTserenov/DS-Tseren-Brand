@@ -3535,3 +3535,75 @@ topics:
     channels:
       video: {url: null, published_at: null}
     notes: "Предложение обсудить пересмотр долгосрочного замысла после опыта."
+
+  - id: "C-173"
+    proposed: 2026-12-18
+    accepted: 2026-12-22
+    area: O5
+    hypostasis: I4
+    type: T3
+    hook: "Задачи кончились?"
+    why_now: "РП442. Жалоб на сайт нет. Заявок на курс тоже. Человек, который так и не смог записаться, вряд ли поставит вам задачу."
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-22-zadachi-konchilis.md"
+    tiktok:
+      audience: "Специалист"
+      series: "Конец эпохи исполнителей"
+      order: 1
+    channels:
+      video: {url: null, published_at: null}
+    notes: "В C-148 человек формулирует собственную задачу, в C-161 ждёт поручения. Здесь специалист замечает потерю клиента, который не обратился за помощью."
+
+  - id: "C-174"
+    proposed: 2026-12-18
+    accepted: 2026-12-22
+    area: O5
+    hypostasis: I4
+    type: T3
+    hook: "Четыре часа на идею"
+    why_now: "РП442. Коллега одобрила идею. История последнего анонса показывает, что три дня ушли на ожидание ответа и только три минуты на публикацию."
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-22-chetyre-chasa-na-ideyu.md"
+    tiktok:
+      audience: "Специалист"
+      series: "Конец эпохи исполнителей"
+      order: 2
+    channels:
+      video: {url: null, published_at: null}
+    notes: "В C-166 студент выбирает, о чём спросить инженера. Здесь специалист решает, какой участок работы стоит ускорить."
+
+  - id: "C-175"
+    proposed: 2026-12-18
+    accepted: 2026-12-22
+    area: O5
+    hypostasis: I4
+    type: T3
+    hook: "Четырнадцать доработок без пользователей"
+    why_now: "РП442. На совещании каждый может предложить доработку. Кто из коллег готов завтра использовать первую версию?"
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-22-chetyrnadtsat-dorabotok-bez-polzovateley.md"
+    tiktok:
+      audience: "Специалист"
+      series: "Конец эпохи исполнителей"
+      order: 3
+    channels:
+      video: {url: null, published_at: null}
+    notes: "Четырнадцать задач ещё предстоит выполнить. В C-168 обсуждается оценка за проект, здесь обещания автора и будущих пользователей."
+
+  - id: "C-176"
+    proposed: 2026-12-18
+    accepted: 2026-12-22
+    area: O5
+    hypostasis: I4
+    type: T3
+    hook: "Кто проверит результат?"
+    why_now: "РП442. Специалист сам выполняет пропущенный в инструкции шаг по памяти. Новичок останавливается именно там."
+    status: written
+    draft_path: "DS-Tseren-Brand/content/video/2026-12-22-kto-proverit-rezultat.md"
+    tiktok:
+      audience: "Специалист"
+      series: "Конец эпохи исполнителей"
+      order: 4
+    channels:
+      video: {url: null, published_at: null}
+    notes: "В C-143 условия спрятаны от ИИ при постановке задачи. Здесь сам проверяющий не замечает пропуска, потому что знает порядок действий наизусть."
