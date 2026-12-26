@@ -1,6 +1,6 @@
 base_url = "http://127.0.0.1:4420"
 title = "Tseren Tserenov"
-description = "Tseren Tserenov — creator of the Intelligent Working Environment (IWE), co-founder of Aisystant Corp."
+description = "Tseren Tserenov — creator of the Intellectual Work Environment (IWE), co-founder of Aisystant Corp."
 default_language = "en"
 compile_sass = false
 build_search_index = false

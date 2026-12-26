@@ -1,6 +1,6 @@
 +++
 title = "What I build"
-description = "Creator of the Intelligent Working Environment (IWE), co-founder of Aisystant Corp."
+description = "Creator of the Intellectual Work Environment (IWE), co-founder of Aisystant Corp."
 template = "page.html"
 [extra]
 category = "About"
@@ -9,7 +9,7 @@ editorial_status = "approved"
 review_note = "Text approved by the author 2026-10-15 (peer session, positioning review, WP-442 Ф19)."
 +++
 
-Creator of the Intelligent Working Environment (IWE). Co-founder of Aisystant Corp, building an ecosystem for intelligence development around it. In all three, a person works, grows on their own, and grows the environment right alongside themselves.
+Creator of the Intellectual Work Environment (IWE). Co-founder of Aisystant Corp, building an ecosystem for intelligence development around it. In all three, a person works, grows on their own, and grows the environment right alongside themselves.
 
 I have lived in Paphos, Cyprus, since 2022.
 
@@ -19,7 +19,7 @@ Engineering concerns how these systems are designed and how they work. Managemen
 
 ### Person + AI environment: IWE {#person-ai}
 
-The first level is a person together with their AI environment as one system. I build this relationship so that people can think, learn, and act with their environment while retaining purpose, judgement, and authorship of their work. The Intelligent Working Environment (IWE) belongs at this level.
+The first level is a person together with their AI environment as one system. I build this relationship so that people can think, learn, and act with their environment while retaining purpose, judgement, and authorship of their work. The Intellectual Work Environment (IWE) belongs at this level.
 
 The Personal Development programme and workshops on systematic self-development help people build the capabilities they bring to this system.
 
