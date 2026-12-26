@@ -1,4 +1,19 @@
-# База знаний о Церене Церенове — для команды бренда
+![Personal brand workshop — ideas, stories, voice, and drafts of Tseren Tserenov](assets/banner.svg)
+
+# Tseren Tserenov: personal brand workshop
+
+**English overview.** This is the working knowledge base behind Tseren Tserenov's public writing: his biography, ideas, stories, voice, and drafts of posts and videos. His team uses it as a source for facts, wording, and voice. The materials are in Russian; in English, read [his manifesto](https://tserenov.com/library/manifesto/) on tserenov.com.
+
+| If you want to | Open |
+|---|---|
+| Learn who Tseren is | [Biography](profile/01-who-i-am.md) (RU) or [About](https://tserenov.com/about/) (EN) |
+| Read his main ideas | [Key ideas](profile/03-key-ideas.md) (RU) |
+| See how the writing is done | [Style guides](style/README.md) and [drafts](content/README.md) (RU) |
+| Build a brand base of your own | [FMT-brand-template](https://github.com/TserenTserenov/FMT-brand-template) |
+
+---
+
+## База знаний о Церене Церенове — для команды бренда
 
 > Готовый набор материалов о Церене как личности, мыслителе и основателе. Отсюда команда берёт факты, формулировки, тезисы и голос для публикаций: не нужно придумывать заново и не нужно дёргать Церена по каждой мелочи.
 

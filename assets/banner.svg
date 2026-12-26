@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="title description">
+  <title id="title">Personal brand workshop</title>
+  <desc id="description">Ideas, stories, voice, and drafts of Tseren Tserenov</desc>
+  <rect width="1200" height="300" rx="18" fill="#26343b"/>
+  <rect x="72" y="62" width="72" height="6" rx="3" fill="#d8a26a"/>
+  <text x="72" y="137" fill="#ffffff" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="54" font-weight="650" letter-spacing="-1">Personal brand workshop</text>
+  <text x="72" y="190" fill="#e8edef" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="26">Ideas, stories, voice, and drafts of Tseren Tserenov</text>
+  <text x="72" y="239" fill="#d8a26a" font-family="Inter, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="17" font-weight="600" letter-spacing="2">PROFILE  ·  STYLE  ·  POSTS  ·  VIDEO</text>
+  <path d="M925 75 h170 a16 16 0 0 1 16 16 v90 a16 16 0 0 1 -16 16 h-105 l-34 34 v-34 h-31 a16 16 0 0 1 -16 -16 v-90 a16 16 0 0 1 16 -16 z" fill="none" stroke="#d8a26a" stroke-width="3" stroke-linejoin="round"/>
+  <line x1="946" y1="127.0" x2="946" y2="145.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="964" y1="116.0" x2="964" y2="156.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="982" y1="105.0" x2="982" y2="167.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1000" y1="119.0" x2="1000" y2="153.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1018" y1="110.0" x2="1018" y2="162.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1036" y1="124.0" x2="1036" y2="148.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1054" y1="114.0" x2="1054" y2="158.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1072" y1="128.0" x2="1072" y2="144.0" stroke="#e8edef" stroke-width="5" stroke-linecap="round"/>
+</svg>
