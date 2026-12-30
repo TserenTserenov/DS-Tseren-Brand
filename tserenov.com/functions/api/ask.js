@@ -4,14 +4,15 @@ const MODEL_ID = "openai/gpt-6-luna";
 const RESERVATION_MICRODOLLARS = 50_000;
 const DAILY_REQUEST_LIMIT = 10;
 const MAX_QUESTION_LENGTH = 500;
+// Current revision first. The previous one stays so that a corpus rollback keeps working.
 const SOURCE_REVISIONS = {
   "ds-knowledge-index-tseren": {
     repository: "DS-Knowledge-Index-Tseren",
-    sha: "3a26b37d7aa4ab4360cdb39473b68992bc75b1b7",
+    shas: ["5b9b55c6a6d7e8d0ad046d8960f56c8877c735ed", "3a26b37d7aa4ab4360cdb39473b68992bc75b1b7"],
   },
   "ds-tseren-brand": {
     repository: "DS-Tseren-Brand",
-    sha: "01ccdfe47874e8e8b81157c86f0fa22156299bf0",
+    shas: ["779ab18fe852f80c0a6b715b09bb4feb4db054dd", "01ccdfe47874e8e8b81157c86f0fa22156299bf0"],
   },
 };
 
@@ -86,10 +87,10 @@ async function callMcp(name, args) {
 
 function sourceUrl(metadata) {
   const source = SOURCE_REVISIONS[metadata?.sourceId];
-  if (!source || source.sha !== metadata.sourceSha) return null;
+  if (!source?.shas.includes(metadata.sourceSha)) return null;
   const parts = metadata.sourceRelPath?.split("/");
   if (!Array.isArray(parts) || parts.some((part) => !part || part === "." || part === "..")) return null;
-  return `https://github.com/TserenTserenov/${source.repository}/blob/${source.sha}/${parts.map(encodeURIComponent).join("/")}`;
+  return `https://github.com/TserenTserenov/${source.repository}/blob/${metadata.sourceSha}/${parts.map(encodeURIComponent).join("/")}`;
 }
 
 function isRelevant(question, document) {
@@ -104,6 +105,9 @@ function isRelevant(question, document) {
 async function findSources(question) {
   const introduction = /(?:с чего начать|начать знакомство).*(?:иде|материал|стат)/iu.test(question)
     || /(?:where should i start|how to start).*(?:ideas|articles|your work)/iu.test(question);
+  // The open MCP puts the author's own page first for these questions; keep it even without shared words.
+  const authorIdea = (/(?<!\p{L})(?:главн\p{L}*\s+иде\p{L}*|мисси\p{L}*)/iu.test(question) && /(?<!\p{L})(?:церен\p{L}*|ваш\p{L}*|вас|тво[йяеёию]\p{L}*|автора?)(?!\p{L})/iu.test(question))
+    || (/\b(?:main idea|mission)\b/iu.test(question) && /\b(?:tseren|your|author)\b/iu.test(question));
   const learningSystems = /(?:как|с чего).*(?:начать|изучать|осваивать).*системн\p{L}*\s+мышлен\p{L}*/iu.test(question);
   const queries = learningSystems
     ? ["системное мышление описание своей системы", "системное мышление рабочий проект", question]
@@ -130,7 +134,8 @@ async function findSources(question) {
     const document = result.value;
     const url = sourceUrl(document.metadata);
     if (!url || typeof document.title !== "string" || typeof document.text !== "string") continue;
-    if (!introduction && !isRelevant(question, document)) continue;
+    const isAuthorPage = authorIdea && document.metadata.sourceId === "ds-tseren-brand" && /\/lifework(?:\.ru)?\.md$/.test(document.id);
+    if (!introduction && !isAuthorPage && !isRelevant(question, document)) continue;
     const text = document.text.replace(/^---\s*\n[\s\S]*?\n---\s*\n/, "").slice(0, 5_500);
     sources.push({ title: document.title, text, url });
     if (sources.length === (introduction ? 1 : learningSystems ? 2 : 3)) break;
