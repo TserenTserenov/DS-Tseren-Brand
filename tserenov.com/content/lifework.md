@@ -10,6 +10,16 @@ editorial_status = "approved"
 
 My lifework is to help people become creators: people who can take an intention through to a working system that makes a difference in other people’s lives.
 
+## The main idea
+
+I help a person make the smallest sufficient change after which they keep growing on their own, together with their AI environment, continuously and throughout life.
+
+It starts with how they live and work. A person notices that their way of living and working is made up of methods, and that these can be chosen. For me, self-development means changing that way of living and working deliberately. As it changes, so does the person’s worldview: which problems they notice and which they take on.
+
+The two main practices are strategising and planning. The first helps choose the problems; the second turns that choice into results for the week and the day. The test is a result in the physical world that can be shown and that someone else can use.
+
+This is how a person becomes a creator. They balance problems of different scales, from themselves and those close to them to a team, a community, and society, and they act in five roles: Learner, Intellectual, Professional, Researcher, and Enlightener. Help from a mentor or a community is their choice; their growth does not depend on it. This is my intent, and we are still gathering the evidence.
+
 ## Building across system levels
 
 The systems I build connect at three levels:

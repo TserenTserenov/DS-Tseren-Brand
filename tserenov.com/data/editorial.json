@@ -72,7 +72,7 @@
       }
     ],
     "lifework_title": "От сегодняшних дел — к будущему цивилизации.",
-    "lifework_description": "Мы делаем каждого человека созидателем. Чтобы каждому досталась своя часть Вселенной. Моё дело связано с развитием людей и создаваемых ими систем. Мой философский горизонт — развитие общества и цивилизации, фронтир науки и познание космоса.",
+    "lifework_description": "Мы делаем каждого человека созидателем: в эпоху ИИ каждому найдётся своё дело и место, куда приложить свой потенциал. Помогаю человеку сделать минимальное достаточное изменение, после которого он растёт дальше сам, вместе со своей ИИ-средой. Моё дело связано с развитием людей и создаваемых ими систем. Мой философский горизонт — развитие общества и цивилизации, фронтир науки и познание космоса.",
     "lifework_link": "Моё дело жизни",
     "video": {
       "label": "Видео и выступления",
@@ -126,7 +126,7 @@
       {
         "level": "Человек + ИИ-среда",
         "title": "Человек и IWE",
-        "description": "Создаю связку человека и ИИ-среды как единую систему. В ней IWE помогает человеку мыслить, учиться и действовать, сохраняя авторство своей работы.",
+        "description": "Создаю связку человека и ИИ-среды как единую систему. В ней IWE помогает человеку мыслить, развиваться и действовать, сохраняя авторство своей работы.",
         "path": "about/#person-ai"
       },
       {
@@ -348,7 +348,7 @@
       }
     ],
     "lifework_title": "Today’s work. Civilisation’s future.",
-    "lifework_description": "My work connects the development of people with the systems they create. My philosophical interests reach further: the future of society and civilisation, the frontiers of science, and our understanding and exploration of the cosmos.",
+    "lifework_description": "I help a person make the smallest sufficient change after which they keep growing on their own, together with their AI environment. My work connects the development of people with the systems they create. My philosophical interests reach further: the future of society and civilisation, the frontiers of science, and our understanding and exploration of the cosmos.",
     "lifework_link": "Read about the work",
     "video": null,
     "socials": [
